@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Haus Salon</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff0f5;
+            color: #333;
+        }
+        header {
+            background-color: #ff69b4;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #ffb6c1;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #ff69b4;
+        }
+        .services, .gallery, .booking {
+            margin-bottom: 40px;
+        }
+        .services div, .gallery div {
+            margin-bottom: 15px;
+        }
+        .gallery img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        form input, form select, form textarea {
+            display: block;
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        form button {
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        form button:hover {
+            background-color: #ff1493;
+        }
+        footer {
+            background-color: #ff69b4;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Glow Haus Salon</h1>
+    <p>Relax. Refresh. Revitalize.</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Book Online</a>
+</nav>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+    <div>
+        <h3>Hair Styling</h3>
+        <p>Professional haircuts, coloring, and styling for all occasions.</p>
+    </div>
+    <div>
+        <h3>Facials & Skin Care</h3>
+        <p>Rejuvenate your skin with our relaxing facial treatments.</p>
+    </div>
+    <div>
+        <h3>Manicure & Pedicure</h3>
+        <p>Keep your nails healthy and beautiful with our manicure and pedicure services.</p>
+    </div>
+    <div>
+        <h3>Massage Therapy</h3>
+        <p>Relieve stress and tension with a variety of massage techniques.</p>
+    </div>
+</section>
+
+<section id="gallery" class="gallery">
+    <h2>Before & After Gallery</h2>
+    <div>
+        <img src="https://img.freepik.com/premium-photo/messy-damaged-hair-back-woman-studio-with-brittle-frizzy-hairstyle-before-treatment-dirty-dry-female-model-with-long-tangled-knot-texture-isolated-by-brown-background_590464-169763.jpg" alt="Before Hair">
+        <img src="https://www.firstforwomen.com/wp-content/uploads/sites/2/2025/03/GettyImages-1482893310.jpg?w=1024&quality=86&strip=all" alt="After Hair">
+    </div>
+    <div>
+        <img src="https://media.istockphoto.com/id/1252855069/photo/anxious-young-woman-look-in-mirror-worried-about-face-acne.jpg?s=612x612&w=0&k=20&c=aZgr7RNxFtEwRvu1boWRwxCEI4hPmtfpxi0DGlT80CQ=" alt="Before Facial">
+        <img src="https://img.freepik.com/free-photo/woman-with-natural-makeup-healthy-skin-portrait-beautiful-female-model-touching-fresh-glowing-hydrated-facial-skin-white-wall-closeup-skin-care-concept_176420-38392.jpg" alt="After Facial">
+    </div>
+</section>
+
+<section id="booking" class="booking">
+    <h2>Book an Appointment</h2>
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <label for="service">Select Service:</label>
+        <select name="service" id="service" required>
+            <option value="hair">Hair Styling</option>
+            <option value="facial">Facials & Skin Care</option>
+            <option value="nails">Manicure & Pedicure</option>
+            <option value="massage">Massage Therapy</option>
+        </select>
+        <label for="date">Preferred Date:</label>
+        <input type="date" name="date" id="date" required>
+        <label for="message">Additional Notes:</label>
+        <textarea name="message" id="message" rows="4" placeholder="Your message..."></textarea>
+        <button type="submit">Book Now</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Glow Haus Salon. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
